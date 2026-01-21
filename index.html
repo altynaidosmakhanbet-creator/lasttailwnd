@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Shortly URL shortening API Challenge</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body class="flex flex-col justify-center items-center bg-gray-100">
+    <div class="flex gap-80 mt-5">
+      <img src="images/logo.svg" alt="" />
+      <img src="images/hamburger.svg" alt="" class="size-7 lg:hidden" />
+      <div
+        class="hidden lg:flex gap-5 lg:text-gray-600 font-bold text-lg lg:-ml-60"
+      >
+        <span>Features</span><span>Pricing</span><span> Resources</span>
+      </div>
+      <div class="hidden lg:flex lg:gap-4 items-center lg:ml-60">
+        <h1 class="lg:text-gray-600 font-bold text-lg">Login</h1>
+        <button
+          class="hidden lg:block rounded-[100px] lg:bg-cyan-400 px-4 font-bold text-white h-10 w-36 text-lg"
+        >
+          Sign Up
+        </button>
+      </div>
+    </div>
+    <img
+      src="images/illustration-working.svg"
+      alt=""
+      class="mt-5 ml-10 lg:ml-[900px]"
+    />
+    <div class="flex flex-col mt-10 ml-12 lg:-mt-96 lg:-ml-[760px]">
+      <h1
+        class="font-bold text-6xl text-black ml-5 lg:max-w-[500px] lg:text-7xl"
+      >
+        More than just shorter links
+      </h1>
+      <p
+        class="text-gray-500 leading-relaxed text-3xl mt-5 max-w-[470px] lg:max-w-[500px] lg:text-2xl"
+      >
+        Build your brand’s recognition and get detailed insights on how your
+        <span class="ml-20 lg:ml-0"> links are performing.</span>
+      </p>
+      <button
+        class="rounded-[100px] bg-cyan-400 px-7 py-5 mt-5 font-bold text-white h-16 w-56 ml-24 text-lg"
+      >
+        Get Started
+      </button>
+    </div>
+    <!-- input -->
+    <div
+      class="bg-blue-950 flex flex-col px-16 py-10 gap-5 rounded-md mt-10 overflow-clip lg:flex-row lg:w-[1200px] lg:mt-20"
+    >
+      <img
+        src="images/bg-shorten-mobile.svg"
+        alt=""
+        class="absolute ml-40 -mt-10 z-0"
+      />
+      <input
+        type="text"
+        placeholder=" Shorten a link here..."
+        class="text-gray-400 bg-white rounded-md py-3 z-10 lg:max-w-[300px] lg:px-[400px] lg:text-gray-500"
+      />
+      <button
+        class="bg-cyan-400 rounded-md px-32 py-3 font-bold text-white z-10 lg:px-16"
+      >
+        Shorten It!
+      </button>
+    </div>
+    <div class="mt-14 ml-5 flex flex-col gap-5 lg:mt-16">
+      <h1 class="text-blue-950 text-3xl font-bold lg:ml-32">
+        Advanced Statistics
+      </h1>
+      <p
+        class="text-gray-400 text-2xl max-w-[400px] leading-relaxed lg:max-w-[600px]"
+      >
+        Track how your links are performing across the web with our advanced
+        statistics dashboard.
+      </p>
+    </div>
+    <div class="flex flex-col lg:flex-row lg:mt-7">
+      <div class="bg-white px-16 mt-22 py-5">
+        <div
+          class="rounded-full bg-violet-950 w-24 h-24 absolute z-10 -mt-14 ml-24"
+        >
+          <img
+            src="images/icon-brand-recognition.svg"
+            alt=""
+            class="mt-6 ml-6 absolute"
+          />
+        </div>
+        <div class="flex flex-col mt-14 gap-5">
+          <h1 class="text-3xl font-bold">Brand Recognition</h1>
+          <p class="text-gray-400 leading-relaxed text-xl max-w-[300px]">
+            Boost your brand recognition with each click. Generic links don’t
+            mean a thing. Branded links help instil confidence in your content.
+          </p>
+        </div>
+      </div>
+      <div class="bg-cyan-400 h-20 w-3 lg:mt-48 lg:w-10 lg:h-3"></div>
+      <div class="bg-white px-16 py-5 lg:mt-32">
+        <div
+          class="rounded-full bg-violet-950 w-24 h-24 absolute z-10 -mt-14 ml-24"
+        >
+          <img
+            src="images/icon-detailed-records.svg"
+            alt=""
+            class="mt-6 ml-7 absolute"
+          />
+        </div>
+        <div class="flex flex-col mt-14 gap-5">
+          <h1 class="text-3xl font-bold">Detailed Records</h1>
+          <p class="text-gray-400 leading-relaxed text-xl max-w-[300px]">
+            Gain insights into who is clicking your links. Knowing when and
+            where people engage with your content helps inform better decisions.
+          </p>
+        </div>
+      </div>
+      <div class="bg-cyan-400 h-20 w-3 lg:mt-48 lg:w-10 lg:h-3"></div>
+      <div class="bg-white px-16 py-5 mb-16 lg:mt-40">
+        <div
+          class="rounded-full bg-violet-950 w-24 h-24 absolute z-10 -mt-14 ml-24"
+        >
+          <img
+            src="images/icon-fully-customizable.svg"
+            alt=""
+            class="mt-6 ml-6 absolute"
+          />
+        </div>
+        <div class="flex flex-col mt-14 gap-5">
+          <h1 class="text-3xl font-bold">Fully Customizable</h1>
+          <p class="text-gray-400 leading-relaxed text-xl max-w-[300px]">
+            Improve brand awareness and content discoverability through
+            customizable links, supercharging audience engagement.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div
+      class="bg-violet-950 flex flex-col gap-10 h-[300px] lg:w-full lg:mt-10"
+    >
+      <img
+        src="images/bg-boost-mobile.svg"
+        alt=""
+        class="z-0 absolute ml-[310px] size-72 lg:hidden"
+      />
+      <img
+        src="images/bg-boost-desktop.svg"
+        alt=""
+        class="hidden lg:block lg:absolute lg:z-0"
+      />
+      <div
+        class="flex flex-row items-center lg:flex-col lg:-ml-[50px] lg:z-10 lg:gap-5 lg:mt-10"
+      >
+        <h1 class="text-white font-bold text-3xl ml-5 z-10">
+          Boost your links today
+        </h1>
+        <button
+          class="rounded-[100px] bg-cyan-400 px-7 py-5 mt-16 font-bold text-white h-16 w-56 ml-12 text-lg mb-24 z-10"
+        >
+          Get Started
+        </button>
+      </div>
+    </div>
+    <div class="bg-purple-950 py-10 w-full lg:-mt-10">
+      <div class="flex flex-col lg:flex-row">
+        <h1 class="text-white text-4xl ml-36">Shortly</h1>
+        <div class="flex flex-col ml-36 mt-10">
+          <h1 class="text-white text-xl">Features</h1>
+          <div class="flex flex-col text-lg mt-5">
+            <span class="text-gray-400"> Link Shortening </span>
+            <span class="text-gray-400"> Branded Links </span>
+            <span class="text-gray-400"> Analytics </span>
+          </div>
+        </div>
+        <div class="flex flex-col ml-36 mt-10">
+          <h1 class="text-white text-xl">Resources</h1>
+          <div class="flex flex-col text-lg mt-5">
+            <span class="text-gray-400"> Blog </span>
+            <span class="text-gray-400"> Developers </span>
+            <span class="text-gray-400"> Support </span>
+          </div>
+        </div>
+        <div class="flex flex-col ml-36 mt-10">
+          <h1 class="text-white text-xl">Company</h1>
+          <div class="flex flex-col text-lg mt-5">
+            <span class="text-gray-400"> About </span>
+            <span class="text-gray-400"> Our Team</span>
+            <span class="text-gray-400"> Careers </span>
+            <span class="text-gray-400"> Contact </span>
+          </div>
+        </div>
+        <div class="flex gap-5 mt-7 ml-28">
+          <img src="images/icon-facebook.svg" alt="" class="lg:size-10" />
+          <img src="images/icon-twitter.svg" alt="" class="lg:size-10" />
+          <img src="images/icon-pinterest.svg" alt="" class="lg:size-10" />
+          <img src="images/icon-instagram.svg" alt="" class="lg:size-10" />
+        </div>
+      </div>
+    </div>
+    <!--   Get Started
+         Detailed Records   Get Started
+    FeaturesBranded Links Analytics Resources Blog Developers
+    Support Company About Our Team Careers Contact -->
+    <!-- 
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by <a href="#">Your Name Here</a>.
+    </div> -->
+  </body>
+</html>
